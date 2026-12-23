@@ -34,4 +34,4 @@ The screenshots use demo or test data.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/osama-majdi-556916383)
+[LinkedIn](https://www.linkedin.com/in/osama-abdel-latif-556916383)
