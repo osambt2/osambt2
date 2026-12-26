@@ -10,7 +10,7 @@ I build ordering, delivery and desktop software, from the screen people tap to t
 
 Guests scan the QR code on their table and fill one cart from several phones. Staff run the floor from a live board.
 
-React, Vite, C#, .NET API, SQL database, Docker
+React, Vite, C#, .NET API, SQL Server
 
 <a href="https://github.com/osambt2/cafe-ordering-system"><img src="images/cafe.webp" width="640" alt="Staff board with ten café tables, showing totals and requests"></a>
 
